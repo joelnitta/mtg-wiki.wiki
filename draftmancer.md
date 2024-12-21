@@ -14,6 +14,8 @@ There is (at least) one difference in format between MTGO from Moxfield and the 
 
 From the "Card Pool" button in the second menu row, select "Custom Card List" and upload the card list.
 
+More detailed info [here](https://draftmancer.com/cubeformat.html).
+
 ## Playing
 
 From there, follow the instructions as given on Draftmancer:
